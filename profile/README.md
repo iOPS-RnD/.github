@@ -180,6 +180,60 @@ Individual repositories define their own contribution requirements, governance a
 
 Researchers, system operators, universities, technology providers and open-source communities are encouraged to reuse the public results and participate through the relevant project repositories.
 
+## Task naming
+
+Task titles classify the work by project, task and type. The GitHub issue number is the identifier, and the title carries the classification.
+
+- Project work: `<PREFIX>-<TASK>-<TYPE> Title`. The task is required.
+- Shared work across projects: `IOPS-<TYPE> Title`, with no task and the type MG or IN.
+
+| Project                              | Prefix |
+|--------------------------------------|--------|
+| Talk2PowerSystem (including Phase 2) | `T2PS` |
+| p-SWAMP                              | `PSP`  |
+| INNO4GRID                            | `I4G`  |
+
+| Type | Name              | Description                                                                                                                |
+|------|-------------------|----------------------------------------------------------------------------------------------------------------------------|
+| `UC` | Use Case          | Operational scenario, actor, expected outcome and acceptance criteria; written so that it can be the basis for validation. |
+| `DD` | Detailed Design   | Design required to satisfy one or more Use Cases.                                                                          |
+| `IM` | Implementation    | Implementation of the design.                                                                                              |
+| `TV` | Test & Validation | Shows that the scenario of the originating Use Case works as intended; not a traditional test report.                      |
+| `RV` | Review            | Peer review of design, implementation, ontology, architecture or validation.                                               |
+| `DP` | Deployment        | Used where there is an actual deployment milestone.                                                                        |
+| `MG` | Management        | Actions, decisions, coordination and reporting.                                                                            |
+| `IN` | Infrastructure    | Environments, repositories, tooling and hosting.                                                                           |
+
+Project work uses MG and IN only when the project has a task for that work.
+
+Project work starts from a Use Case. DD, IM, TV, RV and DP issues are sub-issues of a UC issue, and a TV issue validates against its originating Use Case.
+
+Examples: `T2PS-T1.2-UC Operator asks for the loading of a transmission line` (project work) and `IOPS-MG Agree the quarterly reporting schedule` (shared work). Each project lists its tasks in its own README.
+
+## Issue types and labels
+
+Issue types say what kind of issue it is; labels say what it concerns. Task titles follow the task naming.
+
+| Issue type | Description                                                                                                                                                                  |
+|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Task       | Planned work in a project or shared across projects. The title follows the task naming.                                                                                      |
+| Bug        | An error in something published: a page, model, data set or software.                                                                                                        |
+| Feature    | A suggestion or need for something new or improved (a function, term, model, data set or page), also from outside contributors. When accepted, it becomes one or more tasks. |
+| Question   | A request for information or clarification.                                                                                                                                  |
+
+| Label              | Description                                            |
+|--------------------|--------------------------------------------------------|
+| `Documentation`    | Guides, specifications, READMEs and wiki pages.        |
+| `Testing`          | Test material: test cases, test data and test tooling. |
+| `Demo`             | Demonstrations and demo material.                      |
+| `Code`             | Source code and scripts.                               |
+| `MetaData`         | Ontologies, vocabularies, profiles and schemas.        |
+| `InstanceData`     | Models and data sets.                                  |
+| `good first issue` | Good for newcomers.                                    |
+| `help wanted`      | Extra attention is needed.                             |
+
+GitHub's default labels (accessibility, bug, duplicate, enhancement, invalid, question, wontfix) are also available.
+
 ## About the name
 
 **iOPS** stands for **Intelligent Operated Power System**.
