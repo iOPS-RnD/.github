@@ -59,8 +59,8 @@ p-SWAMP is maintained through its own project organisation while forming part of
 Related repositories include:
 
 - `p-SWAMP` (planned) — fork of p-SWAMP within iOPS-RnD, under consideration;
-- `CIM4Supervision` (planned) — CIM/NC extensions describing sensors (PMU) and the structure of their data;
-- `CIM4Disturbance` (planned) — CIM/NC extensions describing the occurrence of abnormalities.
+- [`CIM4Supervision`](https://github.com/iOPS-RnD/CIM4Supervision) — CIM extension for power system supervision with enhanced PMU support;
+- [`CIM4Disturbance`](https://github.com/iOPS-RnD/CIM4Disturbance) — CIM extension for disturbance modelling with PMU-based detection.
 
 ### [INNO4GRID](https://inno4grid.eu/)
 
@@ -99,13 +99,13 @@ The `resources` repository contains information and material intended to be reus
 
 Project-specific information remains in the individual project repositories.
 
-### CIM4Supervision
+### [CIM4Supervision](https://github.com/iOPS-RnD/CIM4Supervision)
 
-CIM/NC extensions describing sensors (PMU) and the structure of their data. This includes a proposed update to NCP EquipmentReliability, a Supervision profile, and Avro-based time series for exchanging PMU data.
+CIM extension for power system supervision with enhanced PMU support.
 
-### CIM4Disturbance
+### [CIM4Disturbance](https://github.com/iOPS-RnD/CIM4Disturbance)
 
-CIM/NC extensions describing the occurrence of abnormalities. Whether the error itself can be described is still open.
+CIM extension for disturbance modelling with PMU-based detection.
 
 ## Shared software and tooling
 
@@ -131,6 +131,12 @@ iOPS-RnD/
 ├── .github
 │     Organisation profile and common GitHub community files
 │
+├── CIM4Disturbance
+│     CIM extension for disturbance modelling with PMU-based detection
+│
+├── CIM4Supervision
+│     CIM extension for power system supervision with enhanced PMU support
+│
 ├── resources
 │     Shared public information and reusable resources
 │
@@ -141,12 +147,6 @@ iOPS-RnD/
 │
 ├── p-SWAMP                       [PLANNED]
 │     fork of p-SWAMP within iOPS-RnD, under consideration
-│
-├── CIM4Supervision               [PLANNED]
-│     CIM/NC extensions describing sensors (PMU) and the structure of their data
-│
-├── CIM4Disturbance               [PLANNED]
-│     CIM/NC extensions describing the occurrence of abnormalities
 │
 └── future R&D projects and shared components
 ```
