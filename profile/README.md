@@ -226,6 +226,8 @@ Project work starts from a Use Case. DD, IM, TV, RV and DP issues are sub-issues
 
 A task has exactly one assignee, the responsible person. Contributions from other organisations are described in the issue text.
 
+Tasks are planned and followed up in the organisation's private management repository; issues in the public repositories are each handled by a task there.
+
 Examples: `T2PS-T1.2-UC Operator asks for the loading of a transmission line` (project work) and `IOPS-MG Agree the quarterly reporting schedule` (shared work). Each project lists its tasks in its own README.
 
 ## Issue types and labels
