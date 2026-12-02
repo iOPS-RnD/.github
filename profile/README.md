@@ -58,7 +58,9 @@ p-SWAMP is maintained through its own project organisation while forming part of
 
 Related repositories include:
 
-- `p-SWAMP` (planned) — fork of p-SWAMP within iOPS-RnD, under consideration.
+- `p-SWAMP` (planned) — fork of p-SWAMP within iOPS-RnD, under consideration;
+- `CIM4Supervision` (planned) — CIM/NC extensions describing sensors (PMU) and the structure of their data;
+- `CIM4Disturbance` (planned) — CIM/NC extensions describing the occurrence of abnormalities.
 
 ### [INNO4GRID](https://inno4grid.eu/)
 
@@ -97,6 +99,14 @@ The `resources` repository contains information and material intended to be reus
 
 Project-specific information remains in the individual project repositories.
 
+### CIM4Supervision
+
+CIM/NC extensions describing sensors (PMU) and the structure of their data. This includes a proposed update to NCP EquipmentReliability, a Supervision profile, and Avro-based time series for exchanging PMU data.
+
+### CIM4Disturbance
+
+CIM/NC extensions describing the occurrence of abnormalities. Whether the error itself can be described is still open.
+
 ## Shared software and tooling
 
 Several reusable open-source components support more than one iOPS activity.
@@ -131,6 +141,12 @@ iOPS-RnD/
 │
 ├── p-SWAMP                       [PLANNED]
 │     fork of p-SWAMP within iOPS-RnD, under consideration
+│
+├── CIM4Supervision               [PLANNED]
+│     CIM/NC extensions describing sensors (PMU) and the structure of their data
+│
+├── CIM4Disturbance               [PLANNED]
+│     CIM/NC extensions describing the occurrence of abnormalities
 │
 └── future R&D projects and shared components
 ```
@@ -206,7 +222,9 @@ Task titles classify the work by project, task and type. The GitHub issue number
 
 Project work uses MG and IN only when the project has a task for that work.
 
-Project work starts from a Use Case. DD, IM, TV, RV and DP issues are sub-issues of a UC issue, and a TV issue validates against its originating Use Case.
+Project work starts from a Use Case. DD, IM, TV, RV and DP issues are sub-issues of a UC issue, and a TV issue validates against its originating Use Case. The Use Case may belong to another project: it is the shared definition, and each project's implementation and validation hang under it.
+
+A task has exactly one assignee, the responsible person. Contributions from other organisations are described in the issue text.
 
 Examples: `T2PS-T1.2-UC Operator asks for the loading of a transmission line` (project work) and `IOPS-MG Agree the quarterly reporting schedule` (shared work). Each project lists its tasks in its own README.
 
